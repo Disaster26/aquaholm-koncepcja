@@ -334,7 +334,7 @@ textarea{min-height:120px;resize:vertical}
 @media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
 
 
-</style>
+main>section:not(.hero),footer{content-visibility:auto;contain-intrinsic-size:auto 900px}</style>
 </head>
 <body>
 <a class="skip" href="#start">Przejdź do treści</a>
@@ -384,7 +384,7 @@ textarea{min-height:120px;resize:vertical}
     <div class="akcja"><a class="btn" href="#wanny">Zobacz wanny</a></div>
     <p class="info"><span><i class="bab"></i>Transport gratis</span><span><i class="bab"></i>Raty 0%</span><span><i class="bab"></i>PayPo - zapłać za 30 dni</span><span><i class="bab"></i>BLIK</span><span><i class="bab"></i>Serwis i części</span></p>
     </div>
-    <div class="foto"><video autoplay muted loop playsinline width="1920" height="886" aria-label="Wanny z hydromasażem Aquaholm w działaniu: podświetlenie LED, hydromasaż, sterowanie pilotem" preload="metadata" poster="film/wanny-hero-v6.webp"><source src="film/wanny-hero-v6-720.webm" type="video/webm" media="(max-width:760px)"><source src="film/wanny-hero-v6-720.mp4" type="video/mp4" media="(max-width:760px)"><source src="film/wanny-hero-v6.webm" type="video/webm"><source src="film/wanny-hero-v6.mp4" type="video/mp4"></video><script>if(matchMedia("(max-width:760px)").matches)document.currentScript.previousElementSibling.poster="film/wanny-hero-v6-720.webp"</script></div>
+    <div class="foto"><video data-po autoplay muted loop playsinline width="1920" height="886" aria-label="Wanny z hydromasażem Aquaholm w działaniu: podświetlenie LED, hydromasaż, sterowanie pilotem" preload="metadata" data-poster="film/wanny-hero-v6"><source data-src="film/wanny-hero-v6-720.webm" type="video/webm" media="(max-width:760px)"><source data-src="film/wanny-hero-v6-720.mp4" type="video/mp4" media="(max-width:760px)"><source data-src="film/wanny-hero-v6.webm" type="video/webm"><source data-src="film/wanny-hero-v6.mp4" type="video/mp4"></video><script>(function(v){v.poster=v.getAttribute("data-poster")+(matchMedia("(max-width:760px)").matches?"-720":"")+".webp"})(document.currentScript.previousElementSibling)</script></div>
   </div>
 </section>
 
@@ -549,7 +549,7 @@ textarea{min-height:120px;resize:vertical}
 
 <section class="sek" id="firma" aria-labelledby="h-fi">
   <div class="wrap fi">
-    <figure class="fv"><video autoplay muted loop playsinline preload="none" poster="film/magazyn-wanny.webp" width="1024" height="576" data-leniwy aria-label="Magazyn wanien z hydromasażem Aquaholm"><source data-src="film/magazyn-wanny.mp4" type="video/mp4"></video><figcaption>Nasz magazyn: rzędy wanien z hydromasażem przygotowanych do wysyłki. Tak wygląda skala produkcji Aquaholm.</figcaption></figure>
+    <figure class="fv"><video autoplay muted loop playsinline preload="none" data-lposter="film/magazyn-wanny.webp" width="1024" height="576" data-leniwy aria-label="Magazyn wanien z hydromasażem Aquaholm"><source data-src="film/magazyn-wanny.mp4" type="video/mp4"></video><figcaption>Nasz magazyn: rzędy wanien z hydromasażem przygotowanych do wysyłki. Tak wygląda skala produkcji Aquaholm.</figcaption></figure>
     <div>
       <h2 id="h-fi">Projektujemy i produkujemy</h2>
       <p>Aquaholm i APVsport to marki firmy TREG Łukasz Pawluczuk z Bielska Podlaskiego. Zajmujemy się projektowaniem i produkcją wanien z hydromasażem oraz bieżni elektrycznych, na rynek polski i zagraniczne.</p>
@@ -611,8 +611,8 @@ textarea{min-height:120px;resize:vertical}
   <button class="n" type="button" aria-label="Następne"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 5l7 7-7 7"/></svg></button>
   <p></p>
 </div>
-<script src="app.js" defer></script>
-<script src="film.js" defer></script>
-<script src="wa.js" data-firma="Aquaholm" data-kolor="#06243f" defer></script>
+<script src="app.js?v=0112p" defer></script>
+<script src="film.js?v=0112p" defer></script>
+<script src="wa.js?v=0112p" data-firma="Aquaholm" data-kolor="#06243f" defer></script>
 </body>
 </html>
